@@ -1,0 +1,27 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--primary-bg-color);
+  color: #262627;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-bg-color: hsl(27, 82%, 34%);
+  --secondary-bg-color: rgb(213, 146, 46);
+  --tertiary-bg-color: #d5cfca;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.secondary-button {
+  background-color: var(--secondary-bg-color);
+}
+
