@@ -1,21 +1,24 @@
 <template>
-    <router-link to="/">⬅</router-link>
-    <h2>Créer une nouvelle recette</h2>
+      <div class="d-flex justify-content-around p-2 mt-3 mb-3">
+      <router-link to="/" class="btn secondary-button">⬅</router-link>
+      <h1>Nouvelle recette</h1>
+      <AddButton @clicked="goToCreateRecipe"></AddButton>
+    </div>
 
     <form @submit.prevent="addNewRecipe">
       <!-- Champ nom de la recette -->
-      <div>
+      <div class="form-item">
         <label for="name">Nom : </label>
         <input id="name" v-model="recipeData.name" required />
       </div>
 
       <!-- Champ commentaire -->
-      <div>
+      <div class="form-item">
         <label for="comment">Commentaire : </label>
-        <textarea id="comment" v-model="recipeData.comment" placeholder="Votre commentaire"></textarea>
+        <input id="comment" v-model="recipeData.comment"></input>
       </div>
 
-      <button type="submit">Enregistrer</button>
+      <button type="submit" class="btn">Enregistrer</button>
     </form>
 </template>
 
@@ -47,16 +50,23 @@ async function addNewRecipe() {
 </script>
 
 <style scoped>
-.input-section {
-  display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+
+form {
+  background-color: var(--tertiary-bg-color);
+  margin-left: 15px;
+  margin-right: 15px;
+  padding: 20px;
+  border-radius: 20px;
+  bottom: 0;
+  height: 100%;
 }
 
-input {
-  flex: 1;
-  padding: 8px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+.form-item {
+  text-align: left;
+  margin: 5px;
+}
+
+label {
+  margin-right: 5px;
 }
 </style>

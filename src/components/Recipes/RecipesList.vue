@@ -54,6 +54,7 @@ async function removeRecipe(item) {
   max-width: 400px;
   margin: 0 auto;
   padding: 10px;
+  position: relative;
 }
 
 ul {
